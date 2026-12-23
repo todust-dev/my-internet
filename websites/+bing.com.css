@@ -3,10 +3,10 @@ html,
 body,
 .hp_body,
 .hp_top_cover_container::before,
-header,
 #b_content,
 .b_algo,
 .dg_b,
+.tptt,
 #rfPane {
   background-color: transparent !important;
   background: none !important;
@@ -18,6 +18,36 @@ header,
     border 0.5s ease-in-out,
     box-shadow 0.5s ease-in-out !important;
   background-image: none !important;
+}
+
+header[id] {
+  background-color: color-mix(in srgb, var(--rcg) 40%, transparent) !important;
+.b_pinhead > & {
+  background-color: color-mix(in srgb, var(--rcg) 80%, transparent) !important;
+}
+}
+
+#b_tween .sb_similar_tween .sb_tween_favicon {
+  background-color: color-mix(in srgb, var(--wsm) 60%, transparent) !important;
+}
+
+#b_results .b_algo .tpic .wr_fav {
+  background-color: color-mix(in srgb, var(--jvf) 60%, transparent) !important;
+}
+
+.rc_vlCard, .rcvl_wrapper {
+  background-color: color-mix(in srgb, var(--lpw) 60%, transparent) !important;
+}
+.acfdefaultchev .cr {
+  background-color: color-mix(in srgb, var(--rwk) 80%, transparent) !important;
+&:hover {
+  background-color: color-mix(in srgb, var(--ycd) 80%, transparent) !important;
+}
+}
+
+/* @bing-extra */
+#b_results .b_algo .b_imgcap_img {
+  filter: drop-shadow(3px 2px 2px #000);
 }
 
 /* bing-hidden */
@@ -33,3 +63,4 @@ header,
 footer {
   display: none !important;
 }
+

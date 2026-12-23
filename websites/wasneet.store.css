@@ -1,0 +1,21 @@
+/* wasneet-transparency */
+body {
+  background-color: transparent !important;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  transition:
+    background-color 0.5s ease-in-out,
+    background 0.5s ease-in-out,
+    border 0.5s ease-in-out,
+    box-shadow 0.5s ease-in-out !important;
+  background-image: none !important;
+}
+
+.header {
+  background-color: color-mix(in srgb, #111 60%, transparent) !important;
+}
+
+.panel {
+  background-color: color-mix(in srgb, rgba(20, 20, 20, 0.85) 60%, transparent) !important;
+}

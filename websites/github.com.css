@@ -44,6 +44,7 @@ aside > div,
 .IssueViewer-module__contentArea--mHr61,
 .SubscriptionSection-module__button--WSUPv,
 .IssueViewer-module__contentArea--IpMnd,
+.Composer__wzr0qb,
 section[aria-label="Events"] > div > div > [data-timeline-event-id],
 .IssueViewer-module__contentArea__ChMIU {
   background-color: transparent !important;
@@ -71,6 +72,10 @@ button[role="tab"] {
 
 [aria-label="Copilot badge"] + div > .js-snippet-clipboard-copy-unpositioned:has(h3) {
   padding: 1em !important;
+}
+
+.Frame__UCwR03, .Items__wBJzVF {
+  background-color: color-mix(in srgb, var(--bgColor-default) 60%, transparent) !important;
 }
 
 /* gh-transparent lists $ Make the files, issues and other lists transparent */

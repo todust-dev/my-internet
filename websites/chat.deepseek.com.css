@@ -64,15 +64,3 @@ div.fcaa63f8.d9fb9344,
 div.aaff8b8f {
   margin-bottom: 1em !important;
 }
-
-/* deepseek-hover show side bar */
-
-.dc04ec1d,
-div.ds-flex {
-  opacity: 0 !important;
-  transition: opacity 0.3s ease-in-out !important;
-
-  &:hover {
-    opacity: 1 !important;
-  }
-}

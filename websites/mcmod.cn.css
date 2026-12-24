@@ -1,5 +1,6 @@
 /* mcmod-transparency */
-:root, body,
+:root,
+body,
 .class-excount > * {
   background-color: transparent !important;
   background: none !important;
@@ -14,28 +15,46 @@
 }
 
 @media (prefers-color-scheme: dark) {
-
-  div, a, ul, li,
+  div,
+  a,
+  ul,
+  li,
   .class-excount .infos .n {
     color: #ddd !important;
   }
-  
-  .m_menu { filter: invert(1) brightness(7); }
-  .m_center a { border-right: 2px solid color-mix(in srgb, #DDD 20%, transparent) !important; }
+
+  .m_menu {
+    filter: invert(1) brightness(7);
+  }
+  .m_center a {
+    border-right: 2px solid color-mix(in srgb, #ddd 20%, transparent) !important;
+  }
 
   .news_block {
     .left {
-      .name a:hover { color: #ffec6e !important; }
+      .name a:hover {
+        color: #ffec6e !important;
+      }
     }
     .right {
-      .addArea a { color: #222 !important; filter: invert(); }
-      .count { background-color: color-mix(in srgb, #e5e9ef 16%, transparent) !important; } 
-      .editor { border-color: color-mix(in srgb, #ddd 32%, transparent) !important; li {color: #666 !important} }
+      .addArea a {
+        color: #222 !important;
+        filter: invert();
+      }
+      .count {
+        background-color: color-mix(in srgb, #e5e9ef 16%, transparent) !important;
+      }
+      .editor {
+        border-color: color-mix(in srgb, #ddd 32%, transparent) !important;
+        li {
+          color: #666 !important;
+        }
+      }
     }
   }
 
   .common-nav {
-    background-color: color-mix(in srgb, #0A0A0A 24%, transparent) !important;
+    background-color: color-mix(in srgb, #0a0a0a 24%, transparent) !important;
     border-color: #181818 !important;
   }
 
@@ -44,12 +63,12 @@
     border-color: transparent !important;
     backdrop-filter: blur(9px);
   }
-  
+
   .common-background {
     opacity: 32% !important;
     filter: brightness(40%);
   }
-  
+
   .common-rowlist-block .title {
     background-color: color-mix(in srgb, #efefef 4%, transparent) !important;
   }
@@ -57,19 +76,18 @@
   #class-rating {
     filter: invert(87%);
   }
-  
+
   .class-info-left .col-lg-4 {
     color: #ddd !important;
     a {
       color: inherit !important;
-    &:hover {
-      color: #fff !important;
-    }
+      &:hover {
+        color: #fff !important;
+      }
     }
   }
 
   .class-excount .star .block-left {
     background-color: color-mix(in srgb, #545b62 32%, transparent) !important;
   }
-
 }

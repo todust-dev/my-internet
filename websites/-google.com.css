@@ -85,20 +85,20 @@ g-popup > div {
   background-color: var(--COEmY) !important;
 }
 
-.PnNbc, .SbLVJc {
+.PnNbc,
+.SbLVJc {
   background-color: color-mix(in srgb, #f7f8fa 40%, transparent) !important;
-@media (prefers-color-scheme:dark) {
-  background-color: color-mix(in srgb, #272930 40%, transparent) !important;
-}
+  @media (prefers-color-scheme: dark) {
+    background-color: color-mix(in srgb, #272930 40%, transparent) !important;
+  }
 }
 
 .ho072b {
   background-color: color-mix(in srgb, #f7f8fa 80%, transparent) !important;
-@media (prefers-color-scheme:dark) {
-  background-color: color-mix(in srgb, #272930 80%, transparent) !important;
+  @media (prefers-color-scheme: dark) {
+    background-color: color-mix(in srgb, #272930 80%, transparent) !important;
+  }
 }
-}
-
 
 /* @AI overview glow */
 #rcnt .RDmXvc {

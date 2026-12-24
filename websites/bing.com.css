@@ -18,9 +18,9 @@ header,
 
 header[id] {
   background-color: color-mix(in srgb, var(--rcg) 40%, transparent) !important;
-.b_pinhead > & {
-  background-color: color-mix(in srgb, var(--rcg) 80%, transparent) !important;
-}
+  .b_pinhead > & {
+    background-color: color-mix(in srgb, var(--rcg) 80%, transparent) !important;
+  }
 }
 
 #b_tween .sb_similar_tween .sb_tween_favicon {
@@ -31,14 +31,15 @@ header[id] {
   background-color: color-mix(in srgb, var(--jvf) 60%, transparent) !important;
 }
 
-.rc_vlCard, .rcvl_wrapper {
+.rc_vlCard,
+.rcvl_wrapper {
   background-color: color-mix(in srgb, var(--lpw) 60%, transparent) !important;
 }
 .acfdefaultchev .cr {
   background-color: color-mix(in srgb, var(--rwk) 80%, transparent) !important;
-&:hover {
-  background-color: color-mix(in srgb, var(--ycd) 80%, transparent) !important;
-}
+  &:hover {
+    background-color: color-mix(in srgb, var(--ycd) 80%, transparent) !important;
+  }
 }
 
 /* bing-hidden */

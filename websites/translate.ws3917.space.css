@@ -1,5 +1,6 @@
 /* weblate-transparency */
-:root, body,
+:root,
+body,
 .sticky-header,
 .table > :not(caption) > * > * {
   background-color: transparent !important;

@@ -74,7 +74,8 @@ button[role="tab"] {
   padding: 1em !important;
 }
 
-.Frame__UCwR03, .Items__wBJzVF {
+.Frame__UCwR03,
+.Items__wBJzVF {
   background-color: color-mix(in srgb, var(--bgColor-default) 60%, transparent) !important;
 }
 

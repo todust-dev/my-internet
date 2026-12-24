@@ -1,6 +1,7 @@
 /* sndcld-transparency */
 /* @(ZenInternet cant go through iframes, use userContent) .mui-1i9nq8r, */
-html, body {
+html,
+body {
   background-color: transparent !important;
   background: none !important;
   border: none !important;
@@ -13,12 +14,16 @@ html, body {
 }
 
 .header {
-  background-color: color-mix(in srgb, var(--background-surface-color) 60%, transparent) !important
+  background-color: color-mix(in srgb, var(--background-surface-color) 60%, transparent) !important;
 }
 
 @keyframes clip {
-  from {mask-position-y: var(--from);}
-  to   {mask-position-y: var(--to);}
+  from {
+    mask-position-y: var(--from);
+  }
+  to {
+    mask-position-y: var(--to);
+  }
 }
 
 .l-container.l-content {
@@ -30,7 +35,6 @@ html, body {
 
   animation: clip linear both;
   animation-timeline: scroll(nearest block);
-
 }
 
 iframe[title="Artist tools"] {
@@ -44,7 +48,7 @@ iframe[title="Artist tools"] {
 
 .truncatedAudioInfo.m-overflow.m-collapsed {
   .truncatedAudioInfo__wrapper::after {
-    display:none;
+    display: none;
   }
   .truncatedAudioInfo__content {
     mask-image: linear-gradient(#fff 70px, transparent 140px);

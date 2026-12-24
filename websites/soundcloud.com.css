@@ -1,6 +1,6 @@
 /* sndcld-transparency */
-html,
-body {
+/* @(ZenInternet cant go through iframes, use userContent) .mui-1i9nq8r, */
+html, body {
   background-color: transparent !important;
   background: none !important;
   border: none !important;
@@ -10,6 +10,45 @@ body {
     background 0.5s ease-in-out,
     border 0.5s ease-in-out,
     box-shadow 0.5s ease-in-out !important;
+}
+
+.header {
+  background-color: color-mix(in srgb, var(--background-surface-color) 60%, transparent) !important
+}
+
+@keyframes clip {
+  from {mask-position-y: var(--from);}
+  to   {mask-position-y: var(--to);}
+}
+
+.l-container.l-content {
+  --from: calc(0% + 46px);
+  --to: calc(100% + 95px);
+  mask-image: linear-gradient(#fff, #fff);
+  mask-size: 100% calc(100vh - 46px);
+  mask-repeat: no-repeat;
+
+  animation: clip linear both;
+  animation-timeline: scroll(nearest block);
+
+}
+
+iframe[title="Artist tools"] {
+  color-scheme: dark !important;
+}
+
+.backgroundGradient {
+  opacity: 60%;
+  mask-image: linear-gradient(#fff 80%, transparent);
+}
+
+.truncatedAudioInfo.m-overflow.m-collapsed {
+  .truncatedAudioInfo__wrapper::after {
+    display:none;
+  }
+  .truncatedAudioInfo__content {
+    mask-image: linear-gradient(#fff 70px, transparent 140px);
+  }
 }
 
 /* sndcld-darkreader */
